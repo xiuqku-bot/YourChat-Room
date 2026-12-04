@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "904684953130",
+    "project_id": "yourchat-room",
+    "storage_bucket": "yourchat-room.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904684953130:android:4e1909166a405f82242d53",
+        "android_client_info": {
+          "package_name": "com.yourchatroom.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNcfahdlKXVpLqrx4DVnztoFF_s7fhb8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
